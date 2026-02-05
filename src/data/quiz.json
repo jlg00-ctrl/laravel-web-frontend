@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "question": "¿Qué es Laravel?",
+    "options": [
+      "Un lenguaje de programación",
+      "Un framework PHP para desarrollo web",
+      "Un sistema operativo",
+      "Una base de datos"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 2,
+    "question": "¿Qué comando crea un nuevo controlador?",
+    "options": [
+      "php artisan make:controller",
+      "php create controller", 
+      "laravel new controller",
+      "composer make:controller"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 3,
+    "question": "¿Qué es Eloquent?",
+    "options": [
+      "Un motor de plantillas",
+      "Un sistema de rutas", 
+      "Un ORM para bases de datos",
+      "Un middleware"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 4, 
+    "question": "¿Dónde se definen las rutas web en Laravel?",
+    "options": [
+      "app/Http/Controllers",
+      "routes/web.php",
+      "database/migrations", 
+      "resources/views"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 5,
+    "question": "¿Qué es una migración?",
+    "options": [
+      "Un archivo de configuración",
+      "Un control de versiones para la estructura de BD",
+      "Un tipo de middleware",
+      "Un comando de Artisan"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 6,
+    "question": "¿Qué hace Blade?",
+    "options": [
+      "Gestiona la base de datos",
+      "Procesa las rutas",
+      "Es el motor de plantillas",
+      "Maneja la autenticación"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 7,
+    "question": "¿Qué comando inicia el servidor de desarrollo?",
+    "options": [
+      "php start server",
+      "laravel serve",
+      "php artisan serve",
+      "npm run dev"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 8,
+    "question": "¿Qué es un Middleware?",
+    "options": [
+      "Un tipo de base de datos",
+      "Un filtro para peticiones HTTP",
+      "Un archivo de vista",
+      "Un comando CLI"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 9,
+    "question": "¿Qué se usa para poblar la BD con datos de prueba?",
+    "options": [
+      "Migrations",
+      "Seeders", 
+      "Factories",
+      "Seeders y Factories"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 10,
+    "question": "¿Qué patrón sigue Laravel?",
+    "options": [
+      "Singleton",
+      "MVC (Model-View-Controller)",
+      "Observer", 
+      "Factory"
+    ],
+    "correctAnswer": 1
+  }
+]

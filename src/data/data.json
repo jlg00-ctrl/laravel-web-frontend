@@ -1,0 +1,116 @@
+{
+  "guide": [
+    {
+      "id": "1",
+      "title": "Introducción a Laravel",
+      "description": "Framework PHP para desarrollo web moderno",
+      "content": "Laravel es un framework PHP moderno y robusto diseñado para facilitar el desarrollo de aplicaciones web siguiendo el patrón MVC (Modelo-Vista-Controlador). Proporciona una sintaxis elegante y herramientas integradas como enrutamiento, gestión de sesiones, caché y seguridad. Su objetivo principal es reducir la complejidad del desarrollo y permitir al programador centrarse en la lógica de negocio.",
+      "difficulty": "Principiante"
+    },
+    {
+      "id": "2",
+      "title": "Routing",
+      "description": "Sistema de rutas para definir endpoints",
+      "content": "El sistema de routing de Laravel permite definir las URLs de la aplicación y asociarlas a controladores o funciones anónimas. Las rutas se definen principalmente en los archivos routes/web.php y routes/api.php. Laravel soporta rutas con parámetros, agrupación de rutas, middleware y nombres de ruta, facilitando una organización clara y mantenible.",
+      "difficulty": "Principiante"
+    },
+    {
+      "id": "3",
+      "title": "Eloquent ORM",
+      "description": "ORM para interactuar con bases de datos",
+      "content": "Eloquent es el ORM (Object Relational Mapping) de Laravel que permite interactuar con bases de datos utilizando clases y objetos en lugar de consultas SQL directas. Cada tabla se representa mediante un modelo, lo que facilita operaciones CRUD, relaciones entre tablas, scopes y mutators, mejorando la legibilidad y mantenibilidad del código.",
+      "difficulty": "Intermedio"
+    },
+    {
+      "id": "4",
+      "title": "Migraciones",
+      "description": "Control de versiones para BD",
+      "content": "Las migraciones en Laravel permiten gestionar el esquema de la base de datos de forma versionada y controlada. Mediante comandos Artisan como php artisan make:migration, se pueden crear, modificar o eliminar tablas de forma consistente entre distintos entornos, evitando errores manuales y facilitando el trabajo en equipo.",
+      "difficulty": "Intermedio"
+    },
+    {
+      "id": "5",
+      "title": "Autenticación",
+      "description": "Sistema de login y registro",
+      "content": "Laravel incluye un sistema de autenticación listo para usar que permite implementar funcionalidades como registro, inicio de sesión, recuperación de contraseña y protección de rutas. Utiliza hashing seguro para contraseñas y se integra fácilmente con middleware para controlar el acceso a diferentes partes de la aplicación.",
+      "difficulty": "Intermedio"
+    },
+    {
+      "id": "6",
+      "title": "Blade",
+      "description": "Motor de plantillas",
+      "content": "Blade es el motor de plantillas de Laravel que permite crear vistas dinámicas de forma sencilla y eficiente. Utiliza una sintaxis clara como {{ $variable }} para mostrar datos y directivas como @if, @foreach y @extends para controlar la lógica de presentación, manteniendo una separación limpia entre vista y lógica.",
+      "difficulty": "Principiante"
+    },
+    {
+      "id": "7",
+      "title": "Middleware",
+      "description": "Filtros para peticiones HTTP",
+      "content": "Los middleware en Laravel actúan como filtros que se ejecutan antes o después de que una petición HTTP llegue al controlador. Se utilizan para tareas como autenticación, verificación de permisos, logging o protección CSRF. Permiten aplicar lógica transversal de forma reutilizable y ordenada.",
+      "difficulty": "Avanzado"
+    },
+    {
+      "id": "8",
+      "title": "APIs REST",
+      "description": "Creación de APIs",
+      "content": "Laravel facilita la creación de APIs RESTful mediante controladores específicos, rutas API y respuestas en formato JSON. Incluye soporte para validación de datos, autenticación mediante tokens y recursos API para estructurar las respuestas, permitiendo construir backends escalables para aplicaciones web y móviles.",
+      "difficulty": "Avanzado"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Crear API REST",
+      "description": "Implementa un CRUD completo",
+      "content": "Esta receta explica paso a paso cómo crear una API REST completa en Laravel, incluyendo la creación de modelos, migraciones, controladores y rutas. Se cubren las operaciones CRUD (crear, leer, actualizar y eliminar) utilizando Eloquent y buenas prácticas para estructurar las respuestas.",
+      "tags": ["api", "eloquent"],
+      "difficulty": "Intermedio"
+    },
+    {
+      "id": "2",
+      "title": "Autenticación JWT",
+      "description": "Implementar auth con tokens",
+      "content": "En esta receta se detalla cómo implementar autenticación basada en JWT (JSON Web Tokens) para APIs en Laravel. Se explica la generación de tokens, su validación en cada petición y la protección de rutas privadas, permitiendo un sistema de autenticación seguro y escalable.",
+      "tags": ["auth", "api"],
+      "difficulty": "Avanzado"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "title": "Sistema de Blog",
+      "description": "Blog completo con usuarios y posts",
+      "fullDescription": "Un blog completo con todas las funcionalidades",
+      "modules": ["Auth", "Eloquent", "Blade"],
+      "difficulty": "Intermedio",
+      "stack": ["Laravel", "MySQL", "Bootstrap"]
+    },
+    {
+      "id": "2",
+      "title": "Tienda E-commerce",
+      "description": "Plataforma de ventas online",
+      "fullDescription": "E-commerce con carrito y pagos",
+      "modules": ["Eloquent", "API", "Auth"],
+      "difficulty": "Avanzado",
+      "stack": ["Laravel", "Vue.js", "Stripe"]
+    },
+    {
+      "id": "3",
+      "title": "Sistema de Reservas",
+      "description": "Plataforma para reservar citas",
+      "fullDescription": "Calendario interactivo para reservas",
+      "modules": ["Eloquent", "Notifications"],
+      "difficulty": "Intermedio",
+      "stack": ["Laravel", "JavaScript", "MySQL"]
+    },
+    {
+      "id": "4",
+      "title": "API para App Móvil",
+      "description": "Backend para aplicación móvil",
+      "fullDescription": "API RESTful con autenticación JWT",
+      "modules": ["API", "JWT", "Testing"],
+      "difficulty": "Avanzado",
+      "stack": ["Laravel", "MySQL", "JWT"]
+    }
+  ]
+}
